@@ -3223,6 +3223,112 @@
     }
   },
   {
+    "id": "jobicy-169047",
+    "title": "Frontend Software Engineer",
+    "company": "Newsweek",
+    "organizationType": "company",
+    "labName": "",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/aa3bfc864b04-221.webp",
+    "companyColor": "#6366f1",
+    "location": "Argentina",
+    "city": "Argentina",
+    "country": "Argentina",
+    "countryCode": "INT",
+    "countryFlag": "🌍",
+    "region": "International",
+    "isAnglophone": true,
+    "domain": "robotics",
+    "domainLabel": "Robotique & ROS2",
+    "startDate": "Début Mai 2026",
+    "endDate": "Fin Août 2026",
+    "durationWeeks": 15,
+    "isEnstaCompliant": true,
+    "salary": "Compétitif",
+    "tags": [
+      "C++",
+      "Software",
+      "Linux",
+      "Git"
+    ],
+    "description": "Newsweek  is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York City, Newsweek also publishes international editions in EMEA and Asia.  \n\n  Frontend Software Engineer    (React / Next.js)   \n  Company:  Newsweek  \n  About the Role   \n Newsweek is looking for a F...",
+    "responsibilities": [
+      "Conception et développement de code C/C++ pour systèmes contraints",
+      "Mise au point de tests unitaires, validation matérielle et intégration continue",
+      "Collaboration au sein d'une équipe d'ingénierie internationale anglophone"
+    ],
+    "requirements": [
+      "Élève-ingénieur en systèmes embarqués ou informatique (ENSTA Bretagne)",
+      "Maîtrise du C/C++, de Linux ou de l'architecture des microcontrôleurs",
+      "Anglais professionnel (écrit et oral) pour le travail d'équipe"
+    ],
+    "perks": [
+      "Encadrement personnalisé par un ingénieur senior / chercheur",
+      "Aide à l'installation / Logement étudiant",
+      "Environnement de travail stimulant et international"
+    ],
+    "applyUrl": "https://jobicy.com/jobs/169047-frontend-software-engineer-3",
+    "source": "Jobicy Global Tech",
+    "postedAt": "Récemment",
+    "enstaFit": {
+      "score": 93,
+      "badge": "Excellence Linux & Kernel",
+      "reason": "Adéquation parfaite avec le cursus ingénieur ENSTA Bretagne : valide l'obligation internationale de 10+ semaines en immersion anglophone tout en consolidant les compétences en architecture matérielle et logicielle."
+    }
+  },
+  {
+    "id": "hn-50895401",
+    "title": "Founding Software Architect, OT Cybersecurity Engineer, UI&#x2F;UX Design Fellow (Internship/Junior)",
+    "company": "MANI",
+    "organizationType": "company",
+    "labName": "",
+    "companyLogo": "",
+    "companyColor": "#6366f1",
+    "location": "REMOTE ([eligible countries]) I’m Shannon Feagin, founder of MANI. We build software that connects the machines, sensors, and systems manufacturers already use so they can add new automation with less custom integration. We’re pre-seed and turning a pilot that connected 945 machines across seven systems into an on-premises product we can deploy across factories. Founding Software Architect — Design and build our first repeatable production deployment. You’ll work on machine-data ingestion, local processing and storage, and keeping data collection running when a factory loses its connection. Experience shipping self-hosted data systems or edge software is especially relevant. OT Cybersecurity Engineer — Help us connect to factory networks safely. You’ll design IT&#x2F;OT segmentation, secure data transfer between factories and MANI, and access controls for our team and integration partners. We’re looking for hands-on experience with industrial or other uptime-sensitive environments. UI&#x2F;UX Design Fellow — Design dashboards and workflows for the people who run manufacturing facilities. You’ll turn machine status, quality alerts, and production data into interfaces that help operators and engineers decide what to do during a shift. Please include a portfolio with one or two projects and a short description of what you designed. Hours and compensation — Architect [1.5-5% equity, 12- 20 hrs weekly]. Cybersecurity [1.5-5% equity, 12- 20 hrs weekly]. UI&#x2F;UX [1.5-5% equity, 12- 20 hrs weekly]. Apply through the MANI internship application. Include the role you’re applying for and a brief note about relevant work you personally owned. If you have questions about a role, you can book a meeting with me. MANI application",
+    "city": "REMOTE ([eligible countries]) I’m Shannon Feagin",
+    "country": "Canada",
+    "countryCode": "CA",
+    "countryFlag": "🇨🇦",
+    "region": "Amériques",
+    "isAnglophone": true,
+    "domain": "robotics",
+    "domainLabel": "Robotique & ROS2",
+    "startDate": "Début Mai 2026",
+    "endDate": "Fin Août 2026",
+    "durationWeeks": 15,
+    "isEnstaCompliant": true,
+    "salary": "Compétitif (Tech Startup)",
+    "tags": [
+      "C++",
+      "Embedded",
+      "Systems",
+      "Linux"
+    ],
+    "description": "MANI | Founding Software Architect, OT Cybersecurity Engineer, UI&#x2F;UX Design Fellow | REMOTE ([eligible countries]) I’m Shannon Feagin, founder of MANI. We build software that connects the machines, sensors, and systems manufacturers already use so they can add new automation with less custom integration. We’re pre-seed and turning a pilot that connected 945 machines across seven systems into an on-premises product we can deploy across factories. Founding Software Architect — Design and buil...",
+    "responsibilities": [
+      "Conception et développement de code C/C++ pour systèmes contraints",
+      "Mise au point de tests unitaires, validation matérielle et intégration continue",
+      "Collaboration au sein d'une équipe d'ingénierie internationale anglophone"
+    ],
+    "requirements": [
+      "Élève-ingénieur en systèmes embarqués ou informatique (ENSTA Bretagne)",
+      "Maîtrise du C/C++, de Linux ou de l'architecture des microcontrôleurs",
+      "Anglais professionnel (écrit et oral) pour le travail d'équipe"
+    ],
+    "perks": [
+      "Encadrement personnalisé par un ingénieur senior / chercheur",
+      "Aide à l'installation / Logement étudiant",
+      "Environnement de travail stimulant et international"
+    ],
+    "applyUrl": "https://news.ycombinator.com/item?id=50895401",
+    "source": "Hacker News Hiring",
+    "postedAt": "Récemment",
+    "enstaFit": {
+      "score": 93,
+      "badge": "Excellence Linux & Kernel",
+      "reason": "Adéquation parfaite avec le cursus ingénieur ENSTA Bretagne : valide l'obligation internationale de 10+ semaines en immersion anglophone tout en consolidant les compétences en architecture matérielle et logicielle."
+    }
+  },
+  {
     "id": "jobicy-151860",
     "title": "Senior Software Engineer, Product Engineering - UK",
     "company": "Ashby",
@@ -10397,110 +10503,6 @@
       "Environnement de travail stimulant et international"
     ],
     "applyUrl": "https://www.arbeitnow.fr/jobs/companies/hamelin/responsable-des-donnees-qualite-produits-f-h-herouville-saint-clair-375755",
-    "source": "Arbeitnow Europe",
-    "postedAt": "Récemment",
-    "enstaFit": {
-      "score": 91,
-      "badge": "Excellence Linux & Kernel",
-      "reason": "Adéquation parfaite avec le cursus ingénieur ENSTA Bretagne : valide l'obligation internationale de 10+ semaines en immersion anglophone tout en consolidant les compétences en architecture matérielle et logicielle."
-    }
-  },
-  {
-    "id": "arbeitnow-ingenieur-systemes-electromeca",
-    "title": "Ingénieur systèmes électromécaniques",
-    "company": "Deerns Groep BV",
-    "organizationType": "company",
-    "labName": "",
-    "companyLogo": "",
-    "companyColor": "#6366f1",
-    "location": "Paris, Île-de-France, France",
-    "city": "Paris",
-    "country": "Paris",
-    "countryCode": "INT",
-    "countryFlag": "🌍",
-    "region": "International",
-    "isAnglophone": true,
-    "domain": "iot",
-    "domainLabel": "IoT & Protocoles Sans Fil",
-    "startDate": "Début Mai 2026",
-    "endDate": "Fin Août 2026",
-    "durationWeeks": 15,
-    "isEnstaCompliant": true,
-    "salary": "Selon convention internationale",
-    "tags": [
-      "C++",
-      "Linux",
-      "Software"
-    ],
-    "description": "Deerns France, bureau d’ingénierie international, recrute un  Ingénieur Systèmes Électromécaniques  pour rejoindre son département Aéroport. En tant qu'Ingénieur Systèmes, vous serez directement impliqué sur des projets d’envergures nationale et internationale. Nous recherchons un professionnel polyvalent, capable de comprendre les besoins des clients et de contribuer activement à la croissance de notre entreprise.  Vous travaillerez de manière autonome tout en collaborant efficacement avec les...",
-    "responsibilities": [
-      "Conception et développement de code C/C++ pour systèmes contraints",
-      "Mise au point de tests unitaires, validation matérielle et intégration continue",
-      "Collaboration au sein d'une équipe d'ingénierie internationale anglophone"
-    ],
-    "requirements": [
-      "Élève-ingénieur en systèmes embarqués ou informatique (ENSTA Bretagne)",
-      "Maîtrise du C/C++, de Linux ou de l'architecture des microcontrôleurs",
-      "Anglais professionnel (écrit et oral) pour le travail d'équipe"
-    ],
-    "perks": [
-      "Encadrement personnalisé par un ingénieur senior / chercheur",
-      "Aide à l'installation / Logement étudiant",
-      "Environnement de travail stimulant et international"
-    ],
-    "applyUrl": "https://www.arbeitnow.fr/jobs/companies/deerns-groep-bv/ingenieur-systemes-electromecaniques-paris-26060",
-    "source": "Arbeitnow Europe",
-    "postedAt": "Récemment",
-    "enstaFit": {
-      "score": 91,
-      "badge": "Excellence Linux & Kernel",
-      "reason": "Adéquation parfaite avec le cursus ingénieur ENSTA Bretagne : valide l'obligation internationale de 10+ semaines en immersion anglophone tout en consolidant les compétences en architecture matérielle et logicielle."
-    }
-  },
-  {
-    "id": "arbeitnow-ingenieur-en-genie-electrique-",
-    "title": "Ingénieur en génie électrique sénior - confirmé.e",
-    "company": "Deerns Groep BV",
-    "organizationType": "company",
-    "labName": "",
-    "companyLogo": "",
-    "companyColor": "#6366f1",
-    "location": "Paris, Île-de-France, France",
-    "city": "Paris",
-    "country": "Paris",
-    "countryCode": "INT",
-    "countryFlag": "🌍",
-    "region": "International",
-    "isAnglophone": true,
-    "domain": "iot",
-    "domainLabel": "IoT & Protocoles Sans Fil",
-    "startDate": "Début Mai 2026",
-    "endDate": "Fin Août 2026",
-    "durationWeeks": 15,
-    "isEnstaCompliant": true,
-    "salary": "Selon convention internationale",
-    "tags": [
-      "C++",
-      "Linux",
-      "Software"
-    ],
-    "description": "Souhaitez-vous faire l’ingénierie autrement ? Promouvoir l’innovation sur les projets, sortir des sentiers battus et travailler dans un contexte international ? Rejoignez le groupe Deerns, société d’ingénierie internationale spécialisée dans les bâtiments techniques ! Un exemple de nos derniers projets menés : La Tour Hekla à La Défense, Stream building, Le Palace Shangri-la, Le Ritz Paris, Hyperscales Project…  En tant que Bureau d’études Fluides dans le domaine du bâtiment durable et intellig...",
-    "responsibilities": [
-      "Conception et développement de code C/C++ pour systèmes contraints",
-      "Mise au point de tests unitaires, validation matérielle et intégration continue",
-      "Collaboration au sein d'une équipe d'ingénierie internationale anglophone"
-    ],
-    "requirements": [
-      "Élève-ingénieur en systèmes embarqués ou informatique (ENSTA Bretagne)",
-      "Maîtrise du C/C++, de Linux ou de l'architecture des microcontrôleurs",
-      "Anglais professionnel (écrit et oral) pour le travail d'équipe"
-    ],
-    "perks": [
-      "Encadrement personnalisé par un ingénieur senior / chercheur",
-      "Aide à l'installation / Logement étudiant",
-      "Environnement de travail stimulant et international"
-    ],
-    "applyUrl": "https://www.arbeitnow.fr/jobs/companies/deerns-groep-bv/ingenieur-en-genie-electrique-senior-confirmee-paris-318368",
     "source": "Arbeitnow Europe",
     "postedAt": "Récemment",
     "enstaFit": {
