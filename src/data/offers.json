@@ -3434,6 +3434,59 @@
     }
   },
   {
+    "id": "jobicy-169715",
+    "title": "Software Engineering Internship, Remote Vehicle Assistance (RVA)",
+    "company": "Motional",
+    "organizationType": "company",
+    "labName": "",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/04d1bd4a6b0d-221.webp",
+    "companyColor": "#6366f1",
+    "location": "Singapore",
+    "city": "Singapore",
+    "country": "Singapour",
+    "countryCode": "SG",
+    "countryFlag": "🇸🇬",
+    "region": "Asie",
+    "isAnglophone": true,
+    "domain": "robotics",
+    "domainLabel": "Robotique & ROS2",
+    "startDate": "Début Mai 2026",
+    "endDate": "Fin Août 2026",
+    "durationWeeks": 15,
+    "isEnstaCompliant": true,
+    "salary": "Compétitif",
+    "tags": [
+      "C++",
+      "Software",
+      "Linux",
+      "Git"
+    ],
+    "description": "The Remote Vehicle Assistance (RVA) Intern will help design and develop software that enables remote human operators to assist autonomous vehicles and overcome gaps in the Operational Design Domain (ODD) for expanded operations. This role involves working across onboard autonomous vehicle systems (perception, planning, and control) as well as low-latency networking and video pipelines to transmit sensor and semantic data out of the vehicle. \n  Responsibilities  \n \n Contribute to software that e...",
+    "responsibilities": [
+      "Conception et développement de code C/C++ pour systèmes contraints",
+      "Mise au point de tests unitaires, validation matérielle et intégration continue",
+      "Collaboration au sein d'une équipe d'ingénierie internationale anglophone"
+    ],
+    "requirements": [
+      "Élève-ingénieur en systèmes embarqués ou informatique (ENSTA Bretagne)",
+      "Maîtrise du C/C++, de Linux ou de l'architecture des microcontrôleurs",
+      "Anglais professionnel (écrit et oral) pour le travail d'équipe"
+    ],
+    "perks": [
+      "Encadrement personnalisé par un ingénieur senior / chercheur",
+      "Aide à l'installation / Logement étudiant",
+      "Environnement de travail stimulant et international"
+    ],
+    "applyUrl": "https://jobicy.com/jobs/169715-software-engineering-internship-remote-vehicle-assistance-rva",
+    "source": "Jobicy Global Tech",
+    "postedAt": "Récemment",
+    "enstaFit": {
+      "score": 93,
+      "badge": "Excellence Linux & Kernel",
+      "reason": "Adéquation parfaite avec le cursus ingénieur ENSTA Bretagne : valide l'obligation internationale de 10+ semaines en immersion anglophone tout en consolidant les compétences en architecture matérielle et logicielle."
+    }
+  },
+  {
     "id": "jobicy-151860",
     "title": "Senior Software Engineer, Product Engineering - UK",
     "company": "Ashby",
@@ -10459,58 +10512,6 @@
     "enstaFit": {
       "score": 91,
       "badge": "Robotique & Perception",
-      "reason": "Adéquation parfaite avec le cursus ingénieur ENSTA Bretagne : valide l'obligation internationale de 10+ semaines en immersion anglophone tout en consolidant les compétences en architecture matérielle et logicielle."
-    }
-  },
-  {
-    "id": "arbeitnow-dir-marketing-ecommerce-cdd-7-",
-    "title": "Dir. Marketing & eCommerce (CDD 7 mois min)",
-    "company": "Les Pépites",
-    "organizationType": "company",
-    "labName": "",
-    "companyLogo": "",
-    "companyColor": "#6366f1",
-    "location": "Annecy, Auvergne-Rhône-Alpes, France",
-    "city": "Annecy",
-    "country": "Annecy",
-    "countryCode": "INT",
-    "countryFlag": "🌍",
-    "region": "International",
-    "isAnglophone": true,
-    "domain": "iot",
-    "domainLabel": "IoT & Protocoles Sans Fil",
-    "startDate": "Début Mai 2026",
-    "endDate": "Fin Août 2026",
-    "durationWeeks": 15,
-    "isEnstaCompliant": true,
-    "salary": "Selon convention internationale",
-    "tags": [
-      "C++",
-      "Linux",
-      "Software"
-    ],
-    "description": "🎯 Ton objectif :     Piloter l'ensemble du périmètre Marketing et eCommerce d'un pure-player des vins et spiritueux sur 7 marchés européens : assurer la continuité des opérations et piloter les chantiers prioritaires 2027.    En 5    hashtags   , ça donne 👉    #Ecommerce #P&amp;L #Roadmap #Management #International     🍒 sur le 🎂 : un périmètre complet et rare, avec 25 personnes et zéro agence externe. Tout est piloté en interne, y compris les développements du site.       🚀 Tes missions prin...",
-    "responsibilities": [
-      "Conception et développement de code C/C++ pour systèmes contraints",
-      "Mise au point de tests unitaires, validation matérielle et intégration continue",
-      "Collaboration au sein d'une équipe d'ingénierie internationale anglophone"
-    ],
-    "requirements": [
-      "Élève-ingénieur en systèmes embarqués ou informatique (ENSTA Bretagne)",
-      "Maîtrise du C/C++, de Linux ou de l'architecture des microcontrôleurs",
-      "Anglais professionnel (écrit et oral) pour le travail d'équipe"
-    ],
-    "perks": [
-      "Encadrement personnalisé par un ingénieur senior / chercheur",
-      "Aide à l'installation / Logement étudiant",
-      "Environnement de travail stimulant et international"
-    ],
-    "applyUrl": "https://www.arbeitnow.fr/jobs/companies/les-pepites/dir-marketing-ecommerce-cdd-7-mois-min-annecy-49324",
-    "source": "Arbeitnow Europe",
-    "postedAt": "Récemment",
-    "enstaFit": {
-      "score": 91,
-      "badge": "Excellence Linux & Kernel",
       "reason": "Adéquation parfaite avec le cursus ingénieur ENSTA Bretagne : valide l'obligation internationale de 10+ semaines en immersion anglophone tout en consolidant les compétences en architecture matérielle et logicielle."
     }
   }
